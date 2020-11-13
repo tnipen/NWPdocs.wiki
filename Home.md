@@ -10,12 +10,6 @@ In addition, we provide a set of **post processed products**, which includes a l
 ## Which product is right for me?
 If you need data for basic surface parameters (temperature, precipitation, wind, humidity, pressure, incoming solar radiation), then use the **post-processed** dataset. If you need multiple ensemble realizations, or special weather parameters use the **MEPS** dataset, and if you need data for the Arctic, use the **AROME Arctic** dataset.
 
-A basic description of the contents and structure of the model files are given [here](https://github.com/metno/NWPdocs/wiki/Files)
-
-**Archive strategy** for MEPS / AROME-Arctic data are described [here](https://github.com/metno/NWPdocs/wiki/MEPS-archive). 
-
-
-
 ## Comments and questions
 
 Missing or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
