@@ -3,7 +3,7 @@ This wiki describes the numerical weather prediction (NWP) forecast products at 
 ## Available products
 We provide forecast data for the Nordics from our [thredds server](https://thredds.met.no/thredds/metno.html). We deliver both the most recent operational forecasts and an archive of past forecasts.
 
-We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System (**MEPS**) covers scandinavia and Finland and **AROME-Arctic** covers Svalbard and surrounding areas. These models provide a wealth of parameters.
+We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System (**MEPS**) covers Scandinavia and Finland and **AROME-Arctic** covers Svalbard and surrounding areas. These models provide a wealth of parameters.
 
 In addition, we provide a set of **post processed products**, which includes a limited number of surface variables that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best estimate for the parameters they provide.
 
