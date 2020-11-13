@@ -1,4 +1,4 @@
-# Documentation for weather model data from MET Norway
+## Documentation for weather model data from MET Norway
 
 ## MET Norway NWP wiki
 For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
