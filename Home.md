@@ -1,4 +1,5 @@
-# This wiki is under construction
+# Developer documentation for weather model data from MET Norway
+
 This wiki is being changed very often, any missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
 
 
