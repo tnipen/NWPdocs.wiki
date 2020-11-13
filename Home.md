@@ -1,8 +1,5 @@
 # Documentation for weather model data from MET Norway
 
-This wiki is being changed very often, any missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
-
-
 ## MET Norway NWP wiki
 For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
 
@@ -18,5 +15,8 @@ A basic description of the contents and structure of the model files are given [
 
 **The post processed products** which form basis of forecasts on yr are described in detail [here](https://github.com/metno/NWPdocs/wiki/Post-processed-products).
 
+# Comments and questions
+
+Missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
 
 
