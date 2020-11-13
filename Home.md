@@ -18,6 +18,6 @@ A basic description of the contents and structure of the model files are given [
 
 ## Comments and questions
 
-Missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
+Missing or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
 
 
