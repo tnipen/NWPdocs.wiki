@@ -1,4 +1,4 @@
-This wiki describes the numerical weather prediction (NWP) forecast products at MET Norway, and how to use them. Note, if you are interested in point forecasts in json format, consider consulting our [locationforecast api](https://api.met.no/weatherapi/locationforecast/2.0/documentation). For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
+This wiki describes the numerical weather prediction (NWP) forecast products at MET Norway, and how to use them. This are gridded data provided in NetCDF file format. Note, if you are interested in point forecasts in json format, check out our [locationforecast api](https://api.met.no/weatherapi/locationforecast/2.0/documentation). For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
 
 ## Available products
 The forecast data are available as NetCDF files on this [thredds server](https://thredds.met.no/thredds/metno.html). For guidance on protocols, data acces etc, see [here](https://github.com/metno/NWPdocs/wiki/Data-access).
