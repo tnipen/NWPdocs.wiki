@@ -12,6 +12,6 @@ If you need data for basic surface parameters (temperature, precipitation, wind,
 
 ## Comments and questions
 
-Missing or unclear information is welcome by filing an issue in the [issues tracker](https://github.com/metno/NWPdocs/issues)
+Missing or unclear information is welcome by filing an issue in the [issues tracker](https://github.com/metno/NWPdocs/issues).
 
 
