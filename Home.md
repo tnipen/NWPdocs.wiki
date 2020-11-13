@@ -15,7 +15,7 @@ A basic description of the contents and structure of the model files are given [
 
 **The post processed products** which form basis of forecasts on yr are described in detail [here](https://github.com/metno/NWPdocs/wiki/Post-processed-products).
 
-# Comments and questions
+## Comments and questions
 
 Missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
 
