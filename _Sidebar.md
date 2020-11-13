@@ -1,4 +1,4 @@
-* [[Overview|https://github.com/metno/NWPdocs/wiki]]
+* [[Overview|/]]
 * [[MEPS/AROME Arctic]]
   - [[Files|MEPS-files]]
   - [[Parameters|MEPS-parameters]]
