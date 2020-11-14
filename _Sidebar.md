@@ -9,7 +9,7 @@
   - [[Known issues|post-proc-issues]]
   - [[Changelog|post-proc-changelog]]
 * [[Arctic model products]]
-* [[Data access]]
+* [[How to access the data]]
   - [[Python]]
   - [[R]]
   - [[Tools]]
