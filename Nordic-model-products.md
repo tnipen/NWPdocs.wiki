@@ -3,3 +3,7 @@ This is the "main" weather forecasting product. The current domain covers Norway
 See [MEPS description](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic) for more details and a domain map (TODO).
 
 [About MEPS](https://drive.google.com/file/d/0B-SaEtrDE91WWEJoNkJiUm5TNzg/view)(to be updated)
+
+|Product                       | Filename
+|--------------------------------- | ------------------------------------------------------------------------ |
+| air_temperature_2m               | meps_lagged_latest |
