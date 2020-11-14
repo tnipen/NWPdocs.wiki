@@ -1,3 +1,7 @@
+## Overview
+
+Our weather forecast data is available in [NetCDF format](https://www.unidata.ucar.edu/software/netcdf/) on https://thredds.met.no/thredds/metno.html and the files follow the [NetCDF/CF conventions](http://cfconventions.org/)
+
 ## How to access latest weather forecast data from met.no
 
 The weather forecast model output is available as [NetCDF](https://www.unidata.ucar.edu/software/netcdf/) files on https://thredds.met.no/thredds/metno.html and the files follow the [NetCDF/CF conventions](http://cfconventions.org/). This page also documents how to navigate and access the data archived here. This page also documents how to access subsets of these files (So as to not have to download multiple GB of data)
