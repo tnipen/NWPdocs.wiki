@@ -14,4 +14,13 @@ If you need data for basic surface parameters (temperature, precipitation, wind,
 
 We welcome comments on the content in this wiki, such as missing or unclear information. Please file an issue in the [issues tracker](https://github.com/metno/NWPdocs/issues).
 
+## Domains
+
+
+Here are shown the domains for the different model outputs: 
+
+![DomainMap](images/domainsshort.png)
+
+Framed by the Blue contour is Arome Arctic, Green is MEPS, and Red  is the YR-product domain (Accessible as Postproduced).
+
 
