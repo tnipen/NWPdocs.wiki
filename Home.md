@@ -7,6 +7,8 @@ We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Predi
 
 In addition, we provide a set of **post processed products**, which includes a limited number of surface variables that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best estimate for the parameters they provide.
 
+![DomainMap](images/domainsshort.png =50%)
+
 ## Which product is right for me?
 If you need data for basic surface parameters (temperature, precipitation, wind, humidity, pressure, incoming solar radiation), then use the **post-processed** dataset. If you need multiple ensemble realizations, or special weather parameters use the **MEPS** dataset. If you need data for the Arctic, use the **AROME Arctic** dataset.
 
