@@ -2,7 +2,6 @@
 * [[Nordic model products]]
   - [[Files|MEPS-files]]
   - [[Parameters|MEPS-parameters]]
-  - [[Archive strategy|MEPS-archive]]
   - [[Changelog|MEPS-changelog]]
 * [[Nordic post-processed products]]
   - [[Files|Post-processed-files]]
