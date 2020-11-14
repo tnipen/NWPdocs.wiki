@@ -3,7 +3,6 @@
   - [[Files|MEPS-files]]
   - [[Parameters|MEPS-parameters]]
   - [[Archive strategy|MEPS-archive]]
-  - [[Known issues|MEPS-issues]]
   - [[Changelog|MEPS-changelog]]
 * [[Nordic post-processed products]]
   - [[Files|Post-processed-files]]
