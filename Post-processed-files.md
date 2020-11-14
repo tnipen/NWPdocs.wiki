@@ -1,6 +1,4 @@
-The operational archive contains the analyses and forecasts that were produced operationally at the time. 
-The “Rerun version 1” folder will contain analyses for a 6 year period (Autumn 2013 to Winter 2018).
-To download a file, just click on it.
+The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 2** folder a recently rerun of analyses for a 6 year period (Autumn 2013 to Spring 2020). The **Archive/Rerun version 1** folder contains analyses for a 6 year period (Autumn 2013 to Winter 2018).
 
 The files are organized as follows:
 
