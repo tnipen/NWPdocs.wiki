@@ -8,18 +8,6 @@ When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html)
 
 ![image.png](images/weather_forecast_folder.png)
 
-
-
-### MetCoOp Ensemble Prediction System (MEPS)
-
-
-
-### MET AROME Arctic
-
-### MET post-processed products
-
-Described somewhat in [Post-processed products](https://github.com/metno/NWPdocs/wiki/Post-processed-products)
-
 ### Other products
 
 This includes ocean-modeldata and others. Will be explained more (Currently explained on: https://drive.google.com/file/d/0B3vvF5TQcILySGZEX1ViY2VlYms/view)
