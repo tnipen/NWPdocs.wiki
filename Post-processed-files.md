@@ -22,10 +22,10 @@ The files are organized as follows:
 
 timestamp = <_year_><_month_><_day_>T<_hour_>Z (UTC or Zulu Time Zone)
 
-Model fields
+Reruns
 ------------
 
-The model fields used in the post-processing are derived from different NWP model systems, depending on the time period.
+The reruns are based on different generations of the NWP modelling system that was availabe at the time.
 
 | time period | background model | File type |
 |:-----------:|:-----------------:|:---------:|
