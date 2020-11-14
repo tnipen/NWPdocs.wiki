@@ -6,10 +6,10 @@ The files are organized as follows:
 
 * [MET post-processed products](https://thredds.met.no/thredds/metno.html)
    * [Latest](https://thredds.met.no/thredds/catalog/metpplatest/catalog.html) Real-time updates and most recent data (latest 4 days). Directory structure:
-      * met_analysis_1_0km_nordic_latest.nc
-      * met_analysis_1_0km_nordic_<_timestamp_>.nc
-      * met_forecast_1_0km_nordic_latest.nc
-      * met_forecast_1_0km_nordic_<_timestamp_>.nc
+      * ```met_analysis_1_0km_nordic_latest.nc```
+      * ```met_analysis_1_0km_nordic_<_timestamp_>.nc```
+      * ```met_forecast_1_0km_nordic_latest.nc```
+      * ```met_forecast_1_0km_nordic_<_timestamp_>.nc```
    * [Archive](https://thredds.met.no/thredds/metno.html) 
      * [Operational](https://thredds.met.no/thredds/catalog/metpparchive/catalog.html) Real-time products are moved into this directory after 4 days
         * <_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc
