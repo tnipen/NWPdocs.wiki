@@ -9,13 +9,9 @@ When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html)
 ![image.png](images/weather_forecast_folder.png)
 
 
-For how to access the file itself see [Subsetting](#subsetting)
 
 ### MetCoOp Ensemble Prediction System (MEPS)
 
-This is the "main" weather forecasting product. The current domain covers Norway, Sweden, Finland, and Estonia. The model is run with 75 seconds timesteps for a total of 66 hours, with output saved for each hour. It has a horizontal grid of 2.5km. The current version is run as a 30-member ensemble valid each 6th hour (TODO: Describe this, and the timeshiftiness)
-
-See [MEPS description](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic) for more details and a domain map (TODO).
 
 
 ### MET AROME Arctic
