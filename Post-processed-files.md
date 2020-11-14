@@ -1,6 +1,6 @@
 The operational archive contains the analyses and forecasts that were produced operationally at the time. 
 The “Rerun version 1” folder will contain analyses for a 6 year period (Autumn 2013 to Winter 2018).
-To download a file, just click on it. See also [Downloading subset of a NetCDF-file from thredds](https://drive.google.com/file/d/1Mmt_l88x74wXbui1lgCVEI56egtLcW01/view).
+To download a file, just click on it.
 
 The files are organized as follows:
 
