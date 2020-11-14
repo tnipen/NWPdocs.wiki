@@ -4,6 +4,7 @@ See [MEPS description](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic) 
 
 [About MEPS](https://drive.google.com/file/d/0B-SaEtrDE91WWEJoNkJiUm5TNzg/view)(to be updated)
 
-|Product                       | Filename
+|Product                       | Contents
 |--------------------------------- | ------------------------------------------------------------------------ |
-| air_temperature_2m               | meps_lagged_latest |
+| meps_lagged_latest               | 30 ensemble members, basic surface variables |
+| meps_lagged_subset               | 30 ensemble members, many variables |
