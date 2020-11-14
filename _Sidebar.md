@@ -6,7 +6,6 @@
 * [[Nordic post-processed products]]
   - [[Files|Post-processed-files]]
   - [[Parameters|Parameters-MET-Nordic]]
-  - [[References]]
   - [[Known issues|post-proc-issues]]
   - [[Changelog|post-proc-changelog]]
 * [[Arctic model products]]
@@ -18,4 +17,5 @@
   - [[What is an ensemble]]
   - [[From x y wind to wind direction]]
   - [[Calculating model-level height]]
+* [[References]]
 * [[Change log]]
