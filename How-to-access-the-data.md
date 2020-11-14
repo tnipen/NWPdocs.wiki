@@ -1,6 +1,4 @@
-This wiki is being changed very often, any missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
-
-# How to access latest weather forecast data from met.no
+## How to access latest weather forecast data from met.no
 
 For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
 
