@@ -17,11 +17,7 @@ This includes ocean-modeldata and others. Will be explained more (Currently expl
 The title says it all: these are products that were produced as part of the daily operation but now kept for archiving. Will be explained more (Currently explained on: https://drive.google.com/file/d/0B-SaEtrDE91WWDkzY3dpZlU1V00/view)
 
 ## Extracting data
-There are three downloading options: 1) Download the whole file via https. This requires large bandwidth and is often not needed. 2) Access using OpenDAP. With this approach you only stream the data you need. Most programming languages support access via OpenDAP.
-
-## Subsetting <a name="subsetting"></a>
-Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved
-
+There are two ways to downloading data: 1) Download the whole file via https. This requires large bandwidth and is often not needed. We do not recommend this approach, unless all data is required. 2) Access using the [OPeNDAP](https://www.opendap.org/)-protocol. With this approach you only stream the data you need. Most programming languages support access via OpenDAP.
 
 ### Subsetting using OPeNDAP web access form
 
