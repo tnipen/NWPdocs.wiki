@@ -8,13 +8,7 @@ When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html)
 
 ![image.png](images/weather_forecast_folder.png)
 
-### Other products
-
-This includes ocean-modeldata and others. Will be explained more (Currently explained on: https://drive.google.com/file/d/0B3vvF5TQcILySGZEX1ViY2VlYms/view)
-
-### Old forecast products
-
-The title says it all: these are products that were produced as part of the daily operation but now kept for archiving. Will be explained more (Currently explained on: https://drive.google.com/file/d/0B-SaEtrDE91WWDkzY3dpZlU1V00/view)
+**Other products** includes ocean-modeldata and others. Will be explained more (Currently explained on: https://drive.google.com/file/d/0B3vvF5TQcILySGZEX1ViY2VlYms/view). **Old forecast products** includes products that were produced as part of the daily operation but now kept for archiving. Will be explained more (Currently explained on: https://drive.google.com/file/d/0B-SaEtrDE91WWDkzY3dpZlU1V00/view)
 
 ## Extracting data
 There are two ways to downloading data: 1) Download the whole file via https. This requires large bandwidth and is often not needed. We do not recommend this approach, unless all data is required. 2) Access using the [OPeNDAP](https://www.opendap.org/)-protocol. With this approach you only stream the data you need. Most programming languages support access via OpenDAP.
