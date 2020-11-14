@@ -25,7 +25,7 @@ timestamp = <_year_><_month_><_day_>T<_hour_>Z (UTC or Zulu Time Zone)
 Reruns
 ------------
 
-The reruns are based on different generations of the NWP modelling system that was availabe at the time.
+The reruns are based on different generations of the NWP modelling system that was availabe at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consiste domain.
 
 | time period | background model | File type |
 |:-----------:|:-----------------:|:---------:|
