@@ -18,7 +18,7 @@ The grid has a spacing of 1km. The coordinate reference system used is Lambert c
 Reruns
 ------------
 
-We have rerun the post-processing for historical dates. The reruns are based on different generations of the NWP modelling system that was availabe at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain.
+We have rerun the post-processing for historical dates. The reruns are based on different generations of the NWP modelling system that was availabe at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the underlying model data changing throughout the period.
 
 | time period | background model | File type |
 |:-----------:|:-----------------:|:---------:|
