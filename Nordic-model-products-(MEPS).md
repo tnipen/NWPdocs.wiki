@@ -8,3 +8,4 @@ See [MEPS description](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic) 
 |--------------------------------- | ------------------------------------------------------------------------ |
 | meps_lagged_latest               | 30 ensemble members, basic surface variables |
 | meps_lagged_subset               | 30 ensemble members, many variables |
+| meps_det_subset               | Control member, many variables |
