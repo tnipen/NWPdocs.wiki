@@ -20,7 +20,7 @@ Reruns
 
 We have occasionally rerun the post-processing back in time to create an archive of historical analyses. The choice and settings of the methods we use is consistent for the entire rerun. The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period.
 
-We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to Spring 2020. **Rerun version 2** contains data for Autumn 2013 to Winter 2018.
+We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to Winter 2018. **Rerun version 2** contains data for Autumn 2013 to Spring 2020. In addition, we archive all operational analyses. This means that the operational archive combined with Rerun version 2 gives a complete archive from Autumn 2013 up until the current time.
 
 | Time period | Modelling system  |
 |-----------|-----------------|
