@@ -21,4 +21,4 @@ Fimex
 Gridpp
 ------
 
-[[Gridpp|https://github.com/metno/gridpp/]] is the gridded post-processor. It includes methods for downscaling grids and bias-correcting fields.
+[[Gridpp|https://github.com/metno/gridpp/]] is a library of post-processing functions that can be used to manipulate NWP data. It is used extensively in the production of the Nordic post-processed products.
