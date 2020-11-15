@@ -3,11 +3,11 @@ This wiki describes the numerical weather prediction (NWP) forecast products at 
 ## Available products
 We provide forecast data for the Nordics from our [thredds server](https://thredds.met.no/thredds/metno.html). We deliver both the most recent operational forecasts and an archive of past forecasts. The products are described in detailed in the links in the side menu.
 
-We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System (**MEPS**) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours. We store a weqlth og informationfrom the model, including ground field, surface fields, and fields throughout the atmosphere.  
+We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System (**MEPS**) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. We store a weqlth og informationfrom the model, including ground field, surface fields, and fields throughout the atmosphere.  
 
-The second modelling system run by MET Norway is **AROME-Arctic**, which covers Svalbard and surrounding areas (the blue box in the map below).
+The second modelling system run by MET Norway is **AROME-Arctic**, which covers Svalbard and surrounding areas (the blue box in the map below). AROME-Arctic provides 1 single deterministic run for 66 h leadtime and 2.5 km grid spacing.
 
-Finally, we provide **post processed products**, which includes a limited number of surface variables taken from MEPS but that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best forecast estimate for the parameters they provide. The post-processed products covers the red box below.
+Finally, we provide **post processed products**, which includes a limited number of surface variables taken from MEPS but that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best forecast estimate for the parameters they provide. The post-processed products covers the red box below. This product is produced on a grid with 1 km grid spacing.
 
 <a href="images/domainsshort.png"><img src="images/domainsshort.png" alt="drawing" width="200px"/></a>
 
