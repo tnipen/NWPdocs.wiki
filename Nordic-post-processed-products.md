@@ -20,8 +20,8 @@ Reruns
 
 We have occasionally rerun the post-processing back in time to create an archive of historical analyses. The choice and settings of the methods we use is consistent for the entire rerun. The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period.
 
-| time period | background model | File type |
-|:-----------:|:-----------------:|:---------:|
+| Time period | Modelling system | File name |
+|-----------|-----------------|---------|
 | 2020.02.04 - now | MEPS (ensemble, 30 members) | [ meps_lagged_6_h_subset_2_5km_<_date_>T<_hour_>Z.nc](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
 | 2016.11.08 - 2020.02.03 | MEPS (ensemble, 10 members) | [ meps_extracted_2_5km_<_date_>T<_hour_>Z.nc](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
 | 2014.06.18 - 2016.11.07 | MET AROME MetCoOp (deterministic) | [AROME_MetCoOp_<_hour_>_fp.nc_<_date_>](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
