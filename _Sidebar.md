@@ -7,7 +7,7 @@
 * [[Nordic post-processed products]]
   - [[Files|Post-processed-files]]
   - [[Parameters|Parameters-MET-Nordic]]
-  - [[Changelog|post-proc-changelog]]
+  - [[History of changes|post-proc-changelog]]
 * [[How to access the data]]
   - [[Python]]
   - [[R]]
