@@ -3,9 +3,11 @@ This wiki describes the numerical weather prediction (NWP) forecast products at 
 ## Available products
 We provide forecast data for the Nordics from our [thredds server](https://thredds.met.no/thredds/metno.html). We deliver both the most recent operational forecasts and an archive of past forecasts. The products are described in detailed in the links in the side menu.
 
-We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System (**MEPS**) covers Scandinavia and Finland and **AROME-Arctic** covers Svalbard and surrounding areas. These models provide a wealth of parameters. MEPS covers the green bounding box in the image below, and AROME-Arctic covers the blue box.
+We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System (**MEPS**) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours. We store a weqlth og informationfrom the model, including ground field, surface fields, and fields throughout the atmosphere.  
 
-In addition, we provide a set of **post processed products**, which includes a limited number of surface variables that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best estimate for the parameters they provide. The post-processed products covers the red box below.
+The second modelling system run by MET Norway is **AROME-Arctic**, which covers Svalbard and surrounding areas (the blue box in the map below).
+
+Finally, we provide **post processed products**, which includes a limited number of surface variables taken from MEPS but that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best forecast estimate for the parameters they provide. The post-processed products covers the red box below.
 
 <a href="images/domainsshort.png"><img src="images/domainsshort.png" alt="drawing" width="200px"/></a>
 
