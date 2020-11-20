@@ -3,7 +3,7 @@
   - [[Files|MEPS-files]]
   - [[Parameters|MEPS-parameters]]
   - [[Changelog|MEPS-changelog]]
-* [[Arctic model products (AROME-Arctic)]]
+* [[AROME-Arctic model products]]
 * [[Nordic post-processed products]]
   - [[Files|Post-processed-files]]
   - [[Parameters|Parameters-MET-Nordic]]
