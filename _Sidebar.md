@@ -11,7 +11,7 @@
 * [[How to access the data]]
   - [[Python]]
   - [[R]]
-  - [[Tools]]
+  - [[Useful tools]]
 * [[FAQ]]
   - [[What is an ensemble]]
   - [[From x y wind to wind direction]]
