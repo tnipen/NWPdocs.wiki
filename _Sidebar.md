@@ -1,4 +1,4 @@
-* [[Overview|/]]
+* [[Overview|https://github.com/metno/NWPdocs/wiki]]
 * [[Nordic model products (MEPS)]]
   - [[Files|MEPS-files]]
   - [[Parameters|MEPS-parameters]]
